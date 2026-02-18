@@ -20,9 +20,15 @@ docker-compose up -d
 ```
 
 This starts:
-- **Kafka** on `localhost:9092`
-- **Zookeeper** on `localhost:2181`
-- **Kafka UI** on `http://localhost:8080` (optional web interface)
+- **Kafka** on `localhost:9092` (~180 MB memory)
+- **Zookeeper** on `localhost:2181` (~67 MB memory)
+- **Total**: ~247 MB (memory-optimized for local development)
+
+**Optional: Start Kafka UI** (adds ~130 MB):
+```bash
+docker-compose --profile ui up -d
+```
+This adds a web interface on `http://localhost:8080` for debugging
 
 ### 2. Run the TUI
 
